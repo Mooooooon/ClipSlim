@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37203.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClipSlim", "ClipSlim\ClipSlim.csproj", "{20B2293A-88E4-4813-A9A3-F873284CBF2B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|ARM64 = Debug|ARM64
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|ARM64 = Release|ARM64
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{20B2293A-88E4-4813-A9A3-F873284CBF2B}.Debug|ARM64.ActiveCfg = Debug|ARM64
+		{20B2293A-88E4-4813-A9A3-F873284CBF2B}.Debug|ARM64.Build.0 = Debug|ARM64
+		{20B2293A-88E4-4813-A9A3-F873284CBF2B}.Debug|x64.ActiveCfg = Debug|x64
+		{20B2293A-88E4-4813-A9A3-F873284CBF2B}.Debug|x64.Build.0 = Debug|x64
+		{20B2293A-88E4-4813-A9A3-F873284CBF2B}.Debug|x86.ActiveCfg = Debug|x86
+		{20B2293A-88E4-4813-A9A3-F873284CBF2B}.Debug|x86.Build.0 = Debug|x86
+		{20B2293A-88E4-4813-A9A3-F873284CBF2B}.Release|ARM64.ActiveCfg = Release|ARM64
+		{20B2293A-88E4-4813-A9A3-F873284CBF2B}.Release|ARM64.Build.0 = Release|ARM64
+		{20B2293A-88E4-4813-A9A3-F873284CBF2B}.Release|x64.ActiveCfg = Release|x64
+		{20B2293A-88E4-4813-A9A3-F873284CBF2B}.Release|x64.Build.0 = Release|x64
+		{20B2293A-88E4-4813-A9A3-F873284CBF2B}.Release|x86.ActiveCfg = Release|x86
+		{20B2293A-88E4-4813-A9A3-F873284CBF2B}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {92B65B7F-63A3-4657-A43A-EABB5B6F97F8}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ClipSlim (Unpackaged)": {
+      "commandName": "Project"
+    },
+    "ClipSlim (Package)": {
+      "commandName": "MsixPackage"
+    }
+  }
+}
